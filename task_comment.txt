@@ -1,0 +1,12 @@
+Completed the Advanced Time Series Forecasting Model Development task.
+
+Repository/Gist link: <https://github.com/suhasi-gadge/Advanced-Time-Series-Forecasting-Model-Development>
+
+Summary:
+- Used the public Daily Minimum Temperatures in Melbourne dataset.
+- Performed time series EDA, including trend, seasonality, decomposition, rolling statistics, ACF/PACF, and stationarity testing.
+- Engineered lag features, rolling statistics, Fourier seasonal terms, date/time components, and expanding statistics.
+- Trained two advanced forecasting models: SARIMAX with Fourier exogenous variables and XGBoost with time-series features.
+- Used a proper time-based split with the final 365 days as the held-out test set.
+- Evaluated models using MAE, RMSE, and MAPE.
+- Visualized forecasts against actual values and documented model strengths and weaknesses.
